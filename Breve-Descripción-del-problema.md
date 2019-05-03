@@ -14,10 +14,11 @@ utilizar el algoritmo de Backtracking.
 Los Obstáculos
 Los obstáculos en la Zona de Intimidación corresponden a torres que lanzan flechas que disminuyen la
 resistencia de los Gladiadores que atraviesan la Zona de Intimidación. Existen tres tipos de obstáculos:
-● Flechas sencillas: reducen una unidad de resistencia y tienen un alcance de una celda alrededor.
-● Flechas con fuego: reduce el doble de las flechas sencillas y tienen un alcance de dos celdas
+
+- Flechas sencillas: reducen una unidad de resistencia y tienen un alcance de una celda alrededor.
+-  Flechas con fuego: reduce el doble de las flechas sencillas y tienen un alcance de dos celdas
 alrededor.
-● Flechas con explosivos: reduce el doble de las flechas con fuego y tienen un alcance de dos celdas
+- Flechas con explosivos: reduce el doble de las flechas con fuego y tienen un alcance de dos celdas
 alrededor.
 Por cada iteración el juego debe colocar tres obstáculos (cualquiera de los tres tipos). Los gladiadores se ven
 
@@ -33,22 +34,27 @@ implementar un algoritmo genético sobre las dos poblaciones. La forma de calcul
 criterio de cada grupo.
 Los estudiantes deben definir cada elemento del algoritmo genético y explicarlo adecuadamente en la
 documentación.
+
 Cada Gladiador debe tener al menos los siguientes atributos:
-➔ Identificador único
-➔ Edad
-➔ Probabilidad de supervivencia en la siguiente generación
-➔ Generaciones esperadas de supervivencia (estimado)
-➔ Inteligencia emocional
-➔ Condición física
-➔ Fuerza en tronco superior
-➔ Fuerza en tronco inferior
-➔ Resistencia (debe calcularlo utilizando los atributos edad, inteligencia emocional, condición física,
+
+- Identificador único
+- Edad
+- Probabilidad de supervivencia en la siguiente generación
+- Generaciones esperadas de supervivencia (estimado)
+- Inteligencia emocional
+- Condición física
+- Fuerza en tronco superior
+- Fuerza en tronco inferior
+- Resistencia (debe calcularlo utilizando los atributos edad, inteligencia emocional, condición física,
 fuerza en tronco superior, fuerza en tronco inferior y cualquier otro atributo que considere necesario
 agregar).
 Los Gladiadores
+
 El juego debe mostrar las siguientes estadísticas:
-➔ Atributos de cada uno de los dos gladiadores seleccionados
-➔ Tiempo que tardó cada gladiador para encontrar la ruta hacia la entrada al coliseo.
-➔ Gráfico que permita describir el avance genético a través de las generaciones.
+
+- Atributos de cada uno de los dos gladiadores seleccionados
+- Tiempo que tardó cada gladiador para encontrar la ruta hacia la entrada al coliseo.
+- Gráfico que permita describir el avance genético a través de las generaciones.
+
 Fin del juego
 El juego termina cuando alguno de los gladiadores logre llegar al final de la zona de intimidación.
