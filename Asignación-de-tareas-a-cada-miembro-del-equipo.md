@@ -2,8 +2,8 @@
 
 - Yo como usuario quiero que un gladiador utilice el algoritmo de pathfinding para encontrar la salida del laberinto.
 - Yo como usuario quiero que un gladiador utilice el algoritmo de backtraking para encontrar la salida del laberinto.
-- Yo como usuario quiero que cada iteración se creen al menos 3 torres nuevas y se coloquen de manera aleatoria.
-- Yo como usuario quiero que las torretas sean capaces de dañar al gladiador con flechas. 
+- Yo como usuario quiero que cada iteración se creen al menos 3 torres nuevas y se coloquen de manera aleatoria(LÓGICAMENTE).
+- Yo como usuario quiero que las torretas sean capaces de dañar al gladiador con flechas(LÓGICAMENTE). 
 - Yo como usuario quiero que solo exista un punto de entrada y un punto de salida en el mapa.
 - Yo como usuario quiero que exista siempre almenos una ruta para que el gladiador logre salir del laberinto.
 - Yo como usuario quiero que cada torre tenga un alcance de disparo diferente. 
