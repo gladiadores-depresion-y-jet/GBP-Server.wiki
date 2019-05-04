@@ -9,7 +9,7 @@
 - Yo como usuario quiero visualizar una ventana dónde se entienda que el juego ha finalizado , esta ventana es abierta cuando un gladiador logra llegar a la entrada del coliseo.  
 
 
-### --------------------------- Segunda iteración -------------------------
+### --------------------------- Segunda iteración ------------------------
 
 - Yo como usuario quiero que solo exista un punto de entrada y un punto de salida en el mapa.
 - Yo como usuario quiero que los gladiadores contengan ciertos tipos de características que los definan.
