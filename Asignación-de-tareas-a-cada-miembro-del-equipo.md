@@ -14,7 +14,7 @@
 
 - Yo como usuario quiero que la simulación utilice un algoritmo genetico para seleccionar al mejor gladiador de cada población.
 - Yo como usuario quiero que los gladiadores contengan ciertos tipos de características que los definan.
-- Yo como usuario quiero visualizar las características de cada gladiador seleccionado.
+- Yo como usuario quiero visualizar las características de cada gladiador seleccionado(ARDUINO).
 - Yo como usuario quiero que cada generación se seleccione al mejor gladiador.
 - Yo como usuario quiero visualizar un gráfico de avance genetico(LÓGICAMENTE).
 
@@ -26,6 +26,8 @@
 
 ## Daniel Sing
 
+- Yo como usuario quiero que visualizar el movimiento de los gladiadores por el mapa.
+- Yo como usuario quiero visualizar las características de cada gladiador seleccionado(GRÁFICAMENTE).
 - Yo como usuario quiero visualizar una ventana dónde se entienda que el juego ha finalizado , esta ventana es abierta cuando un gladiador logra llegar a la entrada del coliseo.
 - Yo como usuario quiero visualizar las flechas que lanzan las torretas.
 
