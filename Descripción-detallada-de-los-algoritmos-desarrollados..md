@@ -1,4 +1,5 @@
 # PathFinding
+
 Este algoritmo se implementó a partir de multiples funciones listadas a continuación:
 
 
@@ -7,7 +8,8 @@ Este algoritmo se implementó a partir de multiples funciones listadas a continu
 		
 -getHCost:Método para calcular el factor H de una celda determinada.
 
-		-getGCost: Método para calcular el factor G de una celda determinada.
+
+-getGCost: Método para calcular el factor G de una celda determinada.
 
 		
 -lowestF: Método para determinar cual celda delimitada en una lista tiene el menor factor F.
@@ -30,7 +32,6 @@ Para todos los vecinos que cumplan las condiciones anteriores se procede a calcu
 Finalmente, si el vecino no está listado en open, se procede a añadir el mismo a open y se prosigue a analizar el resto de vecinos que cumplen las condiciones previamente listadas.
 	
 	
-
 # Backtraking
 
 El algoritmo se implementó de manera recursiva, este se apoya en una única función recursiva que retorna un valor booleano positivo en caso de haber encontrado un camino al objetivo, está función se denomina BackTrackingSolver y funciona de la siguiente manera: 
