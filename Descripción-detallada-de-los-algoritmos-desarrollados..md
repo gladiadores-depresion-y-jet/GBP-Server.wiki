@@ -44,3 +44,38 @@ Si el vecino analizado no es parte del camino de la solución y el vecino no es 
 BackTrackingSolver sobre el mismo, si la misma retorna true, se establece el nodo inicial como padre del vecino anaizado y se retorna un true, de lo contrario se procede a analizar al siguiente vecino que cumpla con las condiciones. 
 Si ninguno de los vecinos lleva a la solución, se retorna un false, lo cual indica que no existe un camino para atravesar el laberinto
 
+
+# Genetic
+
+El algoritmo se implementa utilizando las siguientes clases:
+
+- Gladiator
+- Population
+- Fitness
+- Algorithm
+
+## Gladiator
+
+Esta clase es la encargada de almacenar toda la información de un gladiador incluido su fitness , el cual será utilizado para identificar al individuo como el mejor , esta función de fitness se calcula por medio de las funciones que posee la clase fitness, la clase gladiador también posee un atributo llamada genes que es un vector que almacena la información de los otros atributos, estos luego serán utilizados por la clase algorithm para poder mezclar los datos a la hora de cruzar a dos gladiadores. La clase gladiador también posee un atributo resistentia que es calculado cada vez que los atributos generales de este son cambiados y este calculo se obtiene promediando los atributos del gladiador y dividiendo este promedio entre un número que va a depender de la edad del gladiador , entre más lejos se encuentre de la edad optima entonces este divisor será más grande por lo que su resistencia será menor.
+
+## Population
+
+Contiene un vector de tipo Gladiador, este vector luego será ordenado por la clase algorithm que acomoda a los individuos de mayor a menor dependiendo de su fitness, la clase población solo se encarga de insertar individuos nuevos y obtener individuos que se encuentren en cierto indice del vector.
+
+## Fitness
+
+Es la clase que posee el método para calcular el fitness , este método toma los atributos del gladiador y los divide todos entre un número máximo que seria noventa y nueve , esto dará como resultado un valor flotante que se sumará a una variable , como los atributos del gladiador son cinco y la edad entonces cuando estos atributos alcancen el valor máximo de noventa y nueve cada división dará un valor de "uno" sumando así al flotante un "cinco" , luego para la edad ese "uno" se calcula de la siguiente manera , si el individuo se encuentra en la edad optima que es de 25 - 40 entonces le suma un "uno" a la variable , por otro lado si la edad del individuo se encuentra entre 0 y 24 entonces se toma la edad y se divide entre 25 sumando asi un flotante que será menor entre menos edad tenga el individuo. Si la edad está en valores entre 40 y 99 entonces se toma el número 40 y se divide entre la edad del individuo dando así un flotante menor entre mayor sea la edad del individuo.
+
+## Algorithm 
+
+Este algoritmo es el principal y se utiliza principalmente a la clase población, los principales métodos de esta clase son los siguientes:
+
+- EnvolvePopulation: Utiliza el método sort par acomodar la lista y luego toma a los primeros cinco elementos de la lista que serán objetos gladiador. Estos gladiadores son lo que se utilizaran para cruzar, mutar e invertir y retornar un gladiador final que será luego agregado a una nueva población, luego se agregarán a esta nueva población noventa de los gladiadores viejos.
+
+- Sort: Acomoda al vector de población de mayor a menor según el fitness de cada gladiador.
+
+- CrossOver: Recibe como parametros a dos objetos de tipo gladiador , crea un nuevo gladiador y a este le setea un atributo de genes que contiene información de los genes de los dos objetos parametro , luego de esto retorna al nuevo gladiador.
+
+- Mutate: Toma como parametro a un objeto Gladiador , crea un número random y si este número en la probabilidad de mutación (que es un vector con números) entonces algún valor de la lista de genes es modificado y se recalcula la resistencia del gladiador además de setear los nuevos atributos.
+
+- Inversion: Toma como parametro a un objeto Gladiador , crea un número random y si este número en la probabilidad de inversion(que es solo un número) entonces se toman los genes del gladiador y se invierten sus valores y se vuelve a recalcular la resistencia del gladiador.
