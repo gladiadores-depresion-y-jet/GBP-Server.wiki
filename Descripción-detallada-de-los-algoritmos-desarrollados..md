@@ -20,10 +20,16 @@ Este algoritmo se implementó a partir de multiples funciones listadas a continu
 	
 	
 
+# Backtraking
 
 
+El algoritmo se implementó de manera recursiva, este se apoya en una única función recursiva que retorna un valor booleano positivo en caso de haber encontrado un camino al objetivo, está función se denomina BackTrackingSolver y funciona de la siguiente manera: 
 
 		
+La función BackTrackingSolver recibe los parametros de inicio y final que delimintan la solución. 
 
+Inicilmente se agrega la celda inicial al camino de la solución, si la celda inicial es igual a la final, se retorna un true, de lo contrario se establecen los vecinos de la celda inicial y se procede a analizar los mismos. 
+Si el vecino analizado no es parte del camino de la solución y el vecino no es un obstaculo, se procede a aplicar la función de 				  			
+BackTrackingSolver sobre el mismo, si la misma retorna true, se establece el nodo inicial como padre del vecino anaizado y se retorna un true, de lo contrario se procede a analizar al siguiente vecino que cumpla con las condiciones. 
+Si ninguno de los vecinos lleva a la solución, se retorna un false, lo cual indica que no existe un camino para atravesar el laberinto
 
-# Backtraking
