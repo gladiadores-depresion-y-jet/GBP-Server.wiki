@@ -1,5 +1,5 @@
 ### --------------------------- Primera iteración -------------------------
-# . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2 semanas . . . . . . . . . . . . . . . . . . . . . . .
+# ................................ 2 semanas ..............................
 
 - Yo como usuario quiero que un gladiador utilice el algoritmo de pathfinding para encontrar la salida del laberinto.
 - Yo como usuario quiero que un gladiador utilice el algoritmo de backtraking para encontrar la salida del laberinto.
@@ -11,6 +11,7 @@
 
 
 ### --------------------------- Segunda iteración ------------------------
+# ............................... 1 semanas ..............................
 
 - Yo como usuario quiero que solo exista un punto de entrada y un punto de salida en el mapa.
 - Yo como usuario quiero que los gladiadores contengan ciertos tipos de características que los definan.
@@ -20,6 +21,7 @@
 - Yo como usuario quiero visualizar las flechas que lanzan las torretas. 
 
 ### --------------------------- Tercera iteración -------------------------
+# ................................ 1 semanas ..............................
 
 - Yo como usuario quiero visualizar el tiempo que duró cada algoritmo en enconrar la ruta de salida.
 - Yo como usuario quiero que cada generación se seleccione al mejor gladiador.
