@@ -22,7 +22,7 @@ Para comenzar, el algoritmo toma la lista open y define para cada uno de sus ele
 Para los vecinos del nodo se deben considerar varias condiciones para proceder con el analisis listadas a continuación:
 
 	
--El vecino no puede ser un obstaculo, en caso contrario,no se tomará en cuenta para el analisis realizado por el algoritmo.
+- El vecino no puede ser un obstaculo, en caso contrario,no se tomará en cuenta para el analisis realizado por el algoritmo.
 
 
 - El vecino no debe estar en la lista closed, de ser así,significa que ya fue analizado.
