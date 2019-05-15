@@ -1,6 +1,6 @@
 ### --------------------------- Primera iteración -------------------------
 
-###  -> 2 semanas 
+###  -> 2 semana 
 
 
 - Yo como usuario quiero que un gladiador utilice el algoritmo de pathfinding para encontrar la salida del laberinto.
@@ -14,7 +14,7 @@
 
 ### --------------------------- Segunda iteración ------------------------
 
-###  -> 1 semanas 
+###  -> 1 semana 
 
 
 - Yo como usuario quiero que solo exista un punto de entrada y un punto de salida en el mapa.
