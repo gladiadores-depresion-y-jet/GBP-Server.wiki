@@ -1,5 +1,5 @@
 ### --------------------------- Primera iteración -------------------------
-##                                  2 semanas
+#.................................. 2 semanas .............................
 
 - Yo como usuario quiero que un gladiador utilice el algoritmo de pathfinding para encontrar la salida del laberinto.
 - Yo como usuario quiero que un gladiador utilice el algoritmo de backtraking para encontrar la salida del laberinto.
