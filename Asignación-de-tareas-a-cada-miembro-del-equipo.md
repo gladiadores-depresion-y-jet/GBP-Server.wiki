@@ -1,6 +1,6 @@
 ## Daniel Camacho
 
-- Yo como usuario quiero que un gladiador utilice el algoritmo de pathfinding para encontrar la salida del laberinto.
+- Yo como usuario quiero que un gladiador utilice el algoritmo de pathfinding para encontrar la salida del laberinto. ♦
 - Yo como usuario quiero que un gladiador utilice el algoritmo de backtraking para encontrar la salida del laberinto.
 - Yo como usuario quiero que cada iteración se creen al menos 3 torres nuevas y se coloquen de manera aleatoria(LÓGICAMENTE).
 - Yo como usuario quiero que las torretas sean capaces de dañar al gladiador con flechas(LÓGICAMENTE). 
