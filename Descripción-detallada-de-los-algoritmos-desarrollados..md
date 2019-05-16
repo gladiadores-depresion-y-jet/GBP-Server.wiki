@@ -75,7 +75,7 @@ Este algoritmo es el principal y se utiliza principalmente a la clase población
 
 - Sort: Acomoda al vector de población de mayor a menor según el fitness de cada gladiador.
 
-- CrossOver: Recibe como parametros a dos objetos de tipo gladiador , crea un nuevo gladiador y a este le setea un atributo de genes que contiene información de los genes de los dos objetos parametro , luego de esto retorna al nuevo gladiador.
+- CrossOver: Recibe como parametros a dos objetos de tipo gladiador , crea un nuevo gladiador y a este le setea atributos de la cadena de genes de los dos objetos parametro , luego de esto retorna al nuevo gladiador.
 
 - Mutate: Toma como parametro a un objeto Gladiador , crea un número random y si este número en la probabilidad de mutación (que es un vector con números) entonces algún valor del vector de genes es modificado y se recalcula la resistencia del gladiador además de setear los nuevos atributos.
 
