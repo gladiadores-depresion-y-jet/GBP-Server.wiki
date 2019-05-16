@@ -56,7 +56,8 @@ El algoritmo se implementa utilizando las siguientes clases:
 
 ## Gladiator
 
-Esta clase es la encargada de almacenar toda la información de un gladiador incluido su fitness , el cual será utilizado para identificar al individuo como el mejor , esta función de fitness se calcula por medio de las funciones que posee la clase fitness, la clase gladiador también posee un atributo llamada genes que es un vector que almacena la información de los otros atributos, estos luego serán utilizados por la clase algorithm para poder mezclar los datos a la hora de cruzar a dos gladiadores. La clase gladiador también posee un atributo resistentia que es calculado cada vez que los atributos generales de este son cambiados y este calculo se obtiene promediando los atributos del gladiador y dividiendo este promedio entre un número que va a depender de la edad del gladiador , entre más lejos se encuentre de la edad optima entonces este divisor será más grande por lo que su resistencia será menor.
+Esta clase es la encargada de almacenar toda la información de un gladiador incluido su fitness , el cual será utilizado para identificar al individuo como el mejor , esta función de fitness se calcula por medio de las funciones que posee la clase fitness, la clase gladiador también posee un atributo llamada genes que es un vector que almacena la información acerca del gladiador, estos luego serán utilizados por la clase algorithm para poder mezclar los datos a la hora de cruzar, mutar e invertir a los gladiadores.
+La clase gladiador también posee un atributo resistentia que es calculado cada vez que los atributos generales de este son cambiados y este calculo se obtiene promediando los atributos del gladiador y dividiendo este promedio entre un número que va a depender de la edad del gladiador , entre más lejos se encuentre de la edad optima entonces este divisor será más grande por lo que su resistencia será menor.
 
 ## Population
 
@@ -76,6 +77,6 @@ Este algoritmo es el principal y se utiliza principalmente a la clase población
 
 - CrossOver: Recibe como parametros a dos objetos de tipo gladiador , crea un nuevo gladiador y a este le setea un atributo de genes que contiene información de los genes de los dos objetos parametro , luego de esto retorna al nuevo gladiador.
 
-- Mutate: Toma como parametro a un objeto Gladiador , crea un número random y si este número en la probabilidad de mutación (que es un vector con números) entonces algún valor de la lista de genes es modificado y se recalcula la resistencia del gladiador además de setear los nuevos atributos.
+- Mutate: Toma como parametro a un objeto Gladiador , crea un número random y si este número en la probabilidad de mutación (que es un vector con números) entonces algún valor del vector de genes es modificado y se recalcula la resistencia del gladiador además de setear los nuevos atributos.
 
 - Inversion: Toma como parametro a un objeto Gladiador , crea un número random y si este número en la probabilidad de inversion(que es solo un número) entonces se toman los genes del gladiador y se invierten sus valores y se vuelve a recalcular la resistencia del gladiador.
