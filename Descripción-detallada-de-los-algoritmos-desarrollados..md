@@ -1,4 +1,4 @@
-# PathFinding
+##  PathFinding
 
 Este algoritmo se implementó a partir de multiples funciones listadas a continuación:
 
@@ -32,7 +32,7 @@ Para todos los vecinos que cumplan las condiciones anteriores se procede a calcu
 Finalmente, si el vecino no está listado en open, se procede a añadir el mismo a open y se prosigue a analizar el resto de vecinos que cumplen las condiciones previamente listadas.
 	
 	
-# Backtraking
+##  Backtraking
 
 El algoritmo se implementó de manera recursiva, este se apoya en una única función recursiva que retorna un valor booleano positivo en caso de haber encontrado un camino al objetivo, está función se denomina BackTrackingSolver y funciona de la siguiente manera: 
 
@@ -45,7 +45,7 @@ BackTrackingSolver sobre el mismo, si la misma retorna true, se establece el nod
 Si ninguno de los vecinos lleva a la solución, se retorna un false, lo cual indica que no existe un camino para atravesar el laberinto
 
 
-# Genetic
+## Genetic
 
 El algoritmo se implementa utilizando las siguientes clases:
 
