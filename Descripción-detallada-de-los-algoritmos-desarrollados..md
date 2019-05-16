@@ -61,7 +61,7 @@ La clase gladiador también posee un atributo resistentia que es calculado cada 
 
 ## Population
 
-Contiene un vector de tipo Gladiador, este vector luego será ordenado por la clase algorithm que acomoda a los individuos de mayor a menor dependiendo de su fitness, la clase población solo se encarga de insertar individuos nuevos y obtener individuos que se encuentren en cierto indice del vector.
+Contiene un vector de tipo Gladiador,este vector se llena con un máximo de cien gladiadores, en cada iteración del algoritmo los gladiadores son cruzados produciendo una nueva generación de individuos, este vector luego será ordenado por la clase algorithm que acomoda a los individuos de mayor a menor dependiendo de su fitness esto con el fin de sacar a los mejores gladiadores que quedarán al inicio del vector y estos serán los que se crucen para poder crear una nueva generacio e introducirla nuevamente a la población, la clase población solo se encarga de insertar individuos nuevos y obtener individuos que se encuentren en cierto indice del vector.
 
 ## Fitness
 
